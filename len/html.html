@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 1200px;
+            height: 800px;
+            margin: 50px auto;
+            border: 1px solid black;
+            display: grid;
+            grid-template-rows: 33.3% 33.3% 33.3%;
+            grid-template-columns: 30% 5% 30% 5% 30%;
+            grid-template-areas: "redBlock . greenBlock . blueBlock"
+                                 "redBlock . greenBlock . blueBlock";
+        }
+        .block1{
+            background-color: red;
+            grid-area: redBlock;
+        }
+        .block2{    
+            background-color: green;
+            grid-area: greenBlock;
+        }
+        .block3{
+            background-color: blue;
+            grid-area: blueBlock;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="block1"></div>
+        <div class="block2"></div>
+        <div class="block3"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.for1{
+    width: 75%;
+    background-color: #e45d44;
+    margin: 15px auto;
+}
+.form{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    background-color: #beb8be;
+    padding: 1vw;
+    box-shadow: 0 5px 15px black;
+}
+h2{
+    text-align: center;
+    font-size: calc(1.3rem +1.3vmin);
+}
+input{
+    outline: none;
+    border: none;
+    margin: 2vmin auto;
+    width: 100%;
+    font-size: calc(1rem+1vmin);
+    padding: 1vmin;
+}
+input::placeholder{
+    color: rgb(226, 218,218);
+    font-size: calc(1rem+1vmin);
+    text-align: center;
+}
+input[type="submit"]{
+    background-color: #32a75a;
+    color: white;
+    box-shadow: 0 6px 0 darkgreen;
+}
+input[type="submit"]{
+    cursor: pointer;
+} 
+a{
+    text-decoration: none;
+    color:#e45d44;
+    width: 100%;
+    text-align: center;
+    font-size: bold;
+}
+p{
+    text-align: center;
+    color: white;
+    font-size: calc(.9rem+.9vmin);
+}
+.button-container{
+    display: flex;
+    justify-content: space-between;
+}
+.button-container button{
+    width: 45%;
+    outline: none;
+    border: none;
+    padding: 1vw;
+    color: white;
+    font-size: calc(1rem+1vmin);
+    box-shadow: 3px 3px 15px black;
+}
+.button-container button:first-child{
+    background-color: #3a5ba0;
+}
+.button-container button:last-child{
+    background-color: #1cd7eb;
+}

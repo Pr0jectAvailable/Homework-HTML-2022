@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+}
+.head{
+    width:98vw;
+    height: 110px;
+    background-color: rgb(146, 23, 60);
+    vertical-align: top;
+    padding-top: 3vh;
+    padding: 3vh 3vw;
+}
+.man{
+    width:98vw;
+    height: 10vh;
+    background-color: rgb(105, 3, 51);
+    padding-top: 1vh;
+    padding: 1.7vh 3vw;
+    margin: 1vh 0px ;
+}
+
+h1{
+    margin: 0;
+}
+.ASSide{
+    width:15vw;
+    height: 10vh;
+    background-color: rgb(105, 3, 91);
+    padding-top: 1vh;
+    padding: 1.7vh 3vw;
+    margin: 1vh 0px ;
+}

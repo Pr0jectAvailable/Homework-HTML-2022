@@ -1,0 +1,202 @@
+*{
+    background-color: #f6f6f6;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 2vh;
+    font-weight: 900;
+}
+body{
+    padding: 0 0 0 25px;
+}
+p{
+    margin: 0 0 0 10px;
+}
+.ch{
+    margin: 0 0 0 15px;
+}
+.mu{
+    margin: 0 0 0 0px;
+}
+.fi{
+    margin: 0 0 0 35px;
+}
+.eg{
+    margin: 0 0 0 35px;
+}
+.cr{
+    margin: 0 0 0 0px;
+}
+.be{
+    margin: 0 0 0 25px;
+}
+.co{
+    margin: 0 0 0 21px;
+}
+.ap{
+    margin: 0 0 0 15px;
+}
+header{
+    padding: 4vh 0 0 35vw;
+    height: 10vh;
+    width: 100vw;
+}
+footer{
+    padding: 4vh 0 0 42vw;
+    height: 15vh;
+    width: 96vw;
+    border-top: 1px solid black;
+}
+.Pepper{
+    padding: 40px 0 0 40px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.Apple{
+    padding: 40px 0 0 40px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.Cheese{
+    padding: 40px 0 0 35px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.Corn{
+    padding: 40px 0 0 40px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}   
+.Mushroom{
+    padding: 40px 0 0 35px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.Garlic{
+    padding: 40px 0 0 40px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.Beef{
+    padding: 40px 0 0 40px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.Fish{
+    padding: 40px 0 0 30px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.Eggs{
+    padding: 40px 0 0 30px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.Coriander{
+    padding: 40px 0 0 35px;
+    width: 180px;
+    height: 250px;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0 10px 20px 0;
+    border-radius: 15%;
+    vertical-align: top;
+}
+.img0{
+    margin: 0 0 1vh 0;
+    width: 100px;
+    height: 100px;
+    background: url(Безымянный1.png)  no-repeat center /cover;
+}
+.img1{
+    width: 100px;
+    height: 100px;
+    background: url(Безымянный.png)  no-repeat center /cover;
+}
+.img2{
+    width: 120px;
+    height: 100px;
+    background: url(Безымянный2.png)  no-repeat center /cover;
+}
+.img3{
+    width: 100px;
+    height: 100px;
+    background: url(Безымянный3.png)  no-repeat center /cover;
+}
+.img4{
+    width: 100px;
+    height: 100px;
+    margin: 0 0 0 5px;
+    background: url(Безымянный4.png)  no-repeat center /cover;
+}
+.img5{
+    width: 100px;
+    height: 110px;
+    background: url(Безымянный5.png)  no-repeat center /cover;
+}
+.img6{
+    width: 100px;
+    height: 100px;
+    background: url(Безымянный6.png)  no-repeat center /cover;
+}
+.img7{
+    width: 120px;
+    height: 100px;
+    background: url(Безымянный7.png)  no-repeat center /cover;
+}
+.img8{
+    width: 120px;
+    height: 100px;
+    background: url(Безымянный8.png)  no-repeat center /cover;
+}
+.img9{
+    margin: 0 0 0 5px;
+    width: 100px;
+    height: 100px;
+    background: url(Безымянный9.png)  no-repeat center /cover;
+}

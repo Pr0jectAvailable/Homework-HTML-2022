@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+
+}
+.box{
+    display: flex;
+}
+.box .linner{
+    width: 400px;
+    height: 200px;
+    font-size: 3rem;
+    font-family: sans-serif;
+    font-weight: bold;
+    overflow: hidden;
+    line-height: 200px;
+}
+.box .linner span{
+    position: absolute;
+    animation: textMove 5s linear infinite;
+
+}
+.box .linner:first-child{
+    background-color: rgb(13, 223, 34);
+    color: blue;
+    transform-origin: right;
+    transform: perspective(100px) rotateY(-15deg);
+}
+.box .linner:last-child{
+    background-color: rgb(183, 158, 18);
+    color: rgb(177, 18, 18);
+    transform-origin: left;
+    transform: perspective(100px) rotateY(15deg);
+}
+.box .linner:first-child span{
+    left: -100%;
+    animation-delay: 2.5s;
+}
+@keyframes textMove{
+    from{
+        left: 100%;
+    }
+    to{
+        left: -100%;
+    }
+    
+}
+/* .box:nth-child(4){} */

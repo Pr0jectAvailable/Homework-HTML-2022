@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-weight: 1000;
+    font-size: 2vh;
+}
+body{
+    padding: 2vh 3vw;
+}
+header{
+    background-color: #923158;
+    height: 10vh;
+    width: 94vw;
+    padding: 4.3vh 4vw;
+    margin: 0 0 2vh 0;
+}
+menu{
+    background-color: #6e1237;
+    height: 5vh;
+    width: 94vw;
+    padding: 1.5vh 4vw;
+    margin: 0 0 2vh 0;
+}
+.left{
+    display: inline-block;
+    height: 40vh;
+    width: 17vw;
+    margin: 0 1vw 0 0;
+}
+.as1{
+    padding: 4vh 0 0 3vw;
+    background-color: #b65b80;
+    height: 10vh;
+    width: 17vw;
+    margin: 0 0 2vh 0;
+}
+.as2{
+    padding: 4vh 0 0 3vw;
+    background-color: #b65b80;
+    height: 17vh;
+    width: 17vw;
+    margin: 0 0 2vh 0;
+}
+.seredina{
+    padding: 4vh 0 0 3vw;
+    vertical-align:top;
+    display: inline-block;
+    background-color: #b65b80;
+    height: 40vh;
+    width: 60vw;
+    margin: 0 1vw 0 0;
+}
+.se1{
+    padding: 4vh 0 0 3vw;
+    height: 13vh;
+    width: 50vw;
+    background-color: #db92af;
+    margin: 1vh 0 1vh 0;
+}
+.se2{
+    padding: 4vh 0 0 3vw;
+    height: 13vh;
+    width: 50vw;
+    background-color: #db92af;
+}
+.pravo{
+    padding: 4vh 0 0 3vw;
+    display: inline-block;
+    width: 14.3vw;
+    height: 25vh;
+    background-color: #b65b80;
+    vertical-align:top;
+}
+footer{
+    padding: 1.5vh 4vw;
+    margin: 2vh 0 0 0;
+    background-color: #6e1237;
+    height: 5vh;
+    width: 94vw;
+}

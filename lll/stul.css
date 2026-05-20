@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(2, 109,223);
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+.circle{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(10,224, 92);
+    position: absolute;
+    left: -200px;
+    top: 100px;
+    border-radius: 50%;
+
+/*     animation-name: name1,name2;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-delay: 0s;
+    animation-fill-mode: none; */
+    animation: name1 5s linear infinite normal 0s none;
+
+}
+.circle:hover{
+    animation-play-state: paused ;
+}
+@keyframes name1 {
+    0%{
+        left: -200px;
+    }
+    25%{
+        top: 500px;
+    }
+    50%{
+        left: 48vw;
+    }
+    100%{
+        left: 105vw;
+    }
+}

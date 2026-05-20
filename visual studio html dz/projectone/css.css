@@ -1,0 +1,392 @@
+html {
+    overflow-x: hidden;
+    margin-right: calc(-1 * (100vw - 100%));
+}
+a:active, 
+a:hover,
+a {
+  text-decoration: none;
+  color: #666;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-align: justify;
+}
+body{
+    background-color:#E5E5E5;
+    margin: 0 0 0 9.5vw;
+}
+header{
+    margin: 0 0 2vh 0;
+    width: 80vw;
+    height: 14vh;
+    border-bottom: 1px solid white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.mainblack{
+    display: inline-block;
+    width: 80vw;
+    height: 45vh;
+}
+.mainimg{
+    background: url(image/main_image.jpg) no-repeat center /cover;
+    width: 80vw;
+    height: 45vh;
+}
+.joka{
+    width: 80vw;
+    height: 14vh;
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    top: 53vh;
+    right: 8.7vw;
+}
+.crug1{
+    height: 10vh;
+    width: 10vh;
+    border-radius: 50%;
+    border: 3px solid white;
+    background: url(image/img1.jpg) no-repeat center /cover;
+    transition: 1s;
+
+}
+.crug2{
+    height: 10vh;
+    width: 10vh;
+    border-radius: 50%;
+    border: 3px solid white;
+    background: url(image/img2.jpg)  no-repeat center /cover;
+    transition: 1s;
+}
+.crug3{
+    height: 10vh;
+    width: 10vh;
+    border-radius: 50%;
+    border: 3px solid white;
+    background: url(image/img3.jpg)  no-repeat center /cover;
+    transition: 1s;
+}
+.crug4{
+    height: 10vh;
+    width: 10vh;
+    border-radius: 50%;
+    border: 3px solid white;
+    background: url(image/img4.jpg)  no-repeat center /cover;
+    transition: 1s;
+}
+.crug5{
+    height: 10vh;
+    width: 10vh;
+    border-radius: 50%;
+    border: 3px solid white;
+    background: url(image/img5.jpg)  no-repeat center /cover;
+    transition: 1s;
+}
+.crug1:hover{
+    transform: scale(1.2);
+}
+.crug2:hover{
+    transform: scale(1.2);
+}
+.crug3:hover{
+    transform: scale(1.2);
+}
+.crug4:hover{
+    transform: scale(1.2);
+}
+.crug5:hover{
+    transform: scale(1.2);
+}
+.chetvorka{
+    margin: 3vh 0 0 0;
+    width: 80vw;
+    height: 25vh;
+    display: flex;
+    justify-content: space-between;
+}
+.chet{
+    vertical-align:top;
+    display: inline-block;
+    width: 19vw;
+    height: 26vh;
+    background-color: #f8f9f1;
+}
+.otstup{
+    width: 17vw;
+    height: 11vh;
+    margin: .5vh 1vw .5vh 1vw;
+}
+.black{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    justify-items: center;
+    color: white;
+    width: 19vw;
+    height: 5vh;
+    background-color: rgb(44, 44, 44);
+}
+.chvotimg1{
+    width: 17vw;
+    height: 7vh;
+    background: url(image/block1.jpg)  no-repeat center /cover;
+    margin: 0 0 1vh 0;
+}
+.chvotimg2{
+    width: 17vw;
+    height: 7vh;
+    background: url(image/block2.jpg)  no-repeat center /cover;
+    margin: 0 0 1vh 0;
+}
+.chvotimg3{
+    width: 17vw;
+    height: 7vh;
+    background: url(image/block3.jpg)  no-repeat center /cover;
+    margin: 0 0 1vh 0;
+}
+.chvotimg4{
+    width: 17vw;
+    height: 7vh;
+    background: url(image/block4.jpg)  no-repeat center /cover;
+    margin: 0 0 1vh 0;
+}
+.standarttext{
+    font-size: 1rem;
+    color: grey;
+}
+.recposts{
+    display: flex;
+    flex-direction:row;
+    justify-content: flex-start;
+    width: 90vw;
+    height: 32vh;
+}
+.way5{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 54vw;
+    height: 36vh;
+}
+.rexpospol{
+    width: 25vw;
+    height: 30vh;
+    /* margin: 0 3vw 0 0; */
+}
+.img5way{
+    width: 25vw;
+    height: 7vh;
+}
+.img5wayimg1{
+    width: 25vw;
+    height: 9vh;
+    background: url(image/block5.jpg)  no-repeat center /cover;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.img5wayimg2{
+    width: 25vw;
+    height: 9vh;
+    background: url(image/block6.jpg)  no-repeat center /cover;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.pochtiblack{
+    
+}
+.recpotext{
+
+}
+.Blacktext{
+    text-align:start;
+    margin: 3vh 0 2vh 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.stran{
+    width: 26vw;
+    height: 28vh;
+    padding: 0 0 0 3vw;
+}
+.belbox{
+    padding: 1vh 1vw 1vh 1vw;
+    width: 23vw;
+    height: 24vh;
+    background-color: white;
+}
+.belboximg{
+    width: 5vw;
+    height: 5vh;
+    margin: 0 1vw .5vh 0;
+    background: url(image/block7.jpg)  no-repeat center /cover;
+    float:left;
+}
+footer{
+    width: 80vw;
+    height: 10vh;
+    border-top: 1px solid white;
+}
+.ulka{
+    display: inline-block;
+    list-style: none;
+    vertical-align:right;
+}
+li{
+    vertical-align:right;
+    justify-content: right;
+    justify-items: right;
+    text-align: right;
+}
+.rl{
+    font-size: 2rem;
+}
+.rlw{
+    font-size: 2rem;
+    color: white;
+}
+.texte{
+    width: 10vw;
+    width: 9vh;
+}
+.recpaspp{
+    margin: 2vh 0 3vh 0;
+    display: inline-block;
+    font-size: 1.5rem;
+    color: grey;
+}
+.Blacktext{
+    text-align:start;
+    margin: 3vh 0 2vh 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.Blacktext1{
+    margin: 0 0 1vh 0;
+    text-align:start;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.black1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    justify-items: center;
+    color: white;
+    width: 23vw;
+    height: 5vh;
+    background-color: rgb(44, 44, 44);
+}
+.may5{
+    padding: 1vh 0 0;
+    background-color: rgb(44, 44, 44);
+    width: 4vw;
+    height: 7vh;
+    color: white;
+}
+.wc{
+    font-size: 1.2rem;
+    text-align: center;
+    vertical-align: middle;
+}
+.greyfoot{
+    color: gray;
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: center;
+}
+.blackfoot{
+    color: black;
+    font-weight: 500;
+    font-size: 1.5rem;
+    text-align: center;
+}
+button{
+    color: white;
+    background-color: black;
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    width: 4vw;
+    height: 3vh;
+    margin: 0 0 0 17vw;
+}
+@media only screen and (max-width : 1474px) {
+    .crug3{
+        position: absolute;
+        width: 0;
+        height: 0;
+        border: 0 solid white;
+    }
+    .chetvorka{
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: space-between;
+        height: 55vh;
+    }
+    .stran{
+        display:none;
+    }
+    .way5{
+        width: 80vw;
+    }
+    .rexpospol{
+        width: 35vw;
+    }
+    .img5wayimg1{
+        width: 35vw;
+        height: 13vh;
+    }
+    .img5wayimg2{
+        width: 35vw;
+        height: 13vh;
+    }
+    .img5way{
+        height: 13vh;
+        width: 35vw;
+    }
+    .way5{
+        align-items: flex-start;
+    }
+    .chet{
+        width: 39vw;
+        margin: 0 2vw 0 0;
+    }
+    .black{
+        width: 39vw;
+       
+    }
+    .otstup{
+        
+        width: 37vw;
+    }
+    .chvotimg1{
+        height: 10vh;
+        width: 37vw;
+    }
+    .chvotimg2{
+        width: 37vw;
+    }
+    .chvotimg3{
+        width: 37vw;
+    }
+    .chvotimg4{
+        width: 37vw;
+    }
+    
+    .black{
+        display: inline-block;
+        padding: 1.75vh 0 0 1vw;
+    }
+}

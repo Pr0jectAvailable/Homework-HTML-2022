@@ -1,0 +1,78 @@
+*{
+    box-sizing: border-box;
+}
+.block{
+    width: 500px;
+    height: 500px;
+    border: 2px solid black;
+    padding: 45px;
+    margin-top: 200px ;
+    margin-left: 150px;    
+}
+.block6{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+}
+.block1, .block2{
+
+    background-color: blanchedalmond;
+    display: inline-block;
+}
+.block3, .block4{
+    background-color: rgb(205, 208, 255);
+    display: inline-block;
+}
+.block1{
+    border-radius: 30% 0 0 0;
+}
+.block2{
+    border-radius: 0 30% 0 0;
+}
+.block3{
+    border-radius: 0 0 0 30%;
+}
+.block4{
+    border-radius: 0 0 30% 0;
+}
+.JD {
+    
+    width: 98vw;
+    border: 2px solid black ;
+
+}
+.kopert {
+    border: 2px solid black ;
+    height: 70px;
+    width: 150px;
+    background-color: aqua;
+    margin: 0 10px;
+    vertical-align: top;
+}
+.kopert1 {
+    border: 2px solid black ;
+    height: 50px;
+    width: 150px;
+    background-color: aqua;
+    margin: 0 10px;
+    vertical-align: bottom;
+}
+.kopert2 {
+    border: 2px solid black ;
+    height: 300px;
+    width: 150px;
+    background-color: aqua;
+    margin: 0 10px;
+   
+}
+.kopert3 {
+    border: 2px solid black ;
+    height: 90px;
+    width: 150px;
+    background-color: aqua;
+    margin: 0 10px ;
+    vertical-align: bottom;
+}
+.korka{
+    display: inline-block;
+}

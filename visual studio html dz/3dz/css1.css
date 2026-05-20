@@ -1,0 +1,41 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    padding: 2vh;
+}
+.whatyourdogdoing{
+    padding: 2vh 2vw 2vh 2vw;
+    width: 27vw;
+    height: 56vh;
+    background-color: #f5f5f5;
+}
+.mtdl{
+    font-size: 3vh;
+    font-weight: 700;
+    margin: 0 0 2vh 0;
+}
+img{
+    margin: 0 0 0 1.5vw;
+}
+li{
+    list-style: none;
+    padding-left: 24px; 
+    width: 23vw;
+    height: 3.7vh;
+    padding: 1vh 0 0 2vw;
+}
+.dblue{
+    background: url(blank-check-box.png) no-repeat 3% 50%;
+    background-color: #a5ccda;
+}
+.white{
+    background: url(check-box.png) no-repeat 3% 50%;
+    background-color: #e2e2e2;
+}
+.lblue{
+    background: url(blank-check-box.png) no-repeat 3% 50%;
+    background-color: #add8e6;
+}

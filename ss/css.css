@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    
+}
+.block{
+    padding: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.ba{
+    margin: 0 0 30px 0;
+}
+.sq{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+}
+.rectangel{
+    width: 400px;
+    height: 202px;
+    background-color: blue;
+}
+.circle{
+    width: 200px;
+    height: 202px;
+    background-color: blue;
+    border-radius: 50%;
+}
+.oval{
+    width: 400px;
+    height: 202px;
+    background-color: blue;
+    border-radius: 50%;
+}
+.tr{
+    width: 0px;
+    height: 0px;
+    border-left: 100px solid transparent;
+    border-right: 100px solid transparent;
+    border-bottom: 200px solid  blue;
+}
+.trl{
+    width: 0px;
+    height: 0px;
+    border-top: 100px solid transparent;
+    border-bottom: 100px solid transparent;
+    border-right: 200px solid  blue;
+}

@@ -1,0 +1,60 @@
+*{
+    box-sizing: border-box;
+}
+.head{
+    width:100vw;
+    height: 110px;
+    background-color: blueviolet;
+    vertical-align: top;
+    padding-top: 3vh;
+}
+.man{
+    margin: 2vh 10vw ;
+    width:80vw;
+    height: 10vh;
+    background-color: red;
+    align-content: center;
+    padding-top: 1vh;
+}
+h1{
+    margin: 0;
+}
+.tre{
+    width:80vw;
+    height: 30vh;
+    background-color: greenyellow;
+    align-content: center;
+    margin: 3vh 10vw ;
+    padding: 5vh 3vw;
+}
+.vnut{
+    width:20vw;
+    height: 20vh;
+    background-color: white;
+    align-content: center;
+    display: inline-block;
+    margin: 0px 2.2vw ;
+}
+.fiv{
+    width:80vw;
+    height: 30vh;
+    background-color: blue;
+    align-content: center;
+    margin: 3vh 10vw ;
+    padding: 8vh 1vw;
+}
+.vfut{
+    width:15vw;
+    height: 15vh;
+    background-color: brown;
+    align-content: center;
+    display: inline-block;
+    margin: 0px 0.3vw ;
+}
+.just-do-it{
+    width:100vw;
+    height: 110px;
+    background-color: blueviolet;
+    vertical-align:bottom;
+    padding-top: 3vh;
+}

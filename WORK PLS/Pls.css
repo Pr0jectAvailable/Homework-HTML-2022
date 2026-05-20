@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+.conteiner{
+    width: 90%;
+    height: 50%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.conteiner div{
+    min-width: 200px;
+    width: 30%;
+    min-height: 200px;
+    height: 50%;
+    background-color: red;
+    margin: 1vmin;
+    color: aliceblue;
+    font-size: 4rem;
+}
+
+@media screen and (max-width: 1200px){
+    .conteiner div{
+        background-color: green;
+    }
+}
+.secta1{
+    width: 100vw;
+    height: 50vh;
+}
+.secta1 > div{
+    width: 50%;
+    height: 100%;
+}
+.secta1 div:nth-child(1){
+    background-color: greenyellow;
+}
+.secta1 div:nth-child(2){
+    background-color: rgb(54, 47, 255);
+}
+.secta2{
+    width: 100vw;
+    height: 50vh;
+    background-color: red;
+}

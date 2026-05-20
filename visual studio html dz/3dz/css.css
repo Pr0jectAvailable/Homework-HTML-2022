@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    font-size: 3vh;
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+.gre{
+    width: 50vw;
+    height: 45vh;
+    background-color: #f5f5f5;
+    padding: 1.1vh 0 0 2.4vw;
+}
+.rozovgon{
+    width: 47vw;
+    height: 42vh;
+    background-color: #ed9eae;
+    padding: 1.1vh 0 0 2.4vw;
+}
+li{
+    width: 43vw;
+    margin: 0 0 1vh 0;
+    height: 6.7vh;
+    background-color: #c66376;
+    padding: 0 0 0 1.5vw;
+}
+ol{
+    list-style-position:inside;
+}
+.apd{
+    display: inline-block;
+    background-color: #9e354a;
+    height: 6.7vh;
+    width: 8vw;
+    margin: 0 0 0 0.5vw;
+    padding: 1.5vh 0 0 1.7vw;
+}
+.ord{
+    display: inline-block;
+    background-color: #9e354a;
+    height: 6.7vh;
+    width: 9.3vw;
+    margin: 0 0 0 0.5vw;
+    padding: 1.5vh 0 0 1.7vw;
+}
+.pind{
+    display: inline-block;
+    background-color: #9e354a;
+    height: 6.7vh;
+    width: 11vw;
+    margin: 0 0 0 0.5vw;
+    padding: 1.5vh 0 0 1.7vw;
+}
+.ped{
+    display: inline-block;
+    background-color: #9e354a;
+    height: 6.7vh;
+    width: 7vw;
+    margin: 0 0 0 0.5vw;
+    padding: 1.5vh 0 0 1.7vw;
+}   
+.cherd{
+    display: inline-block;
+    background-color: #9e354a;
+    height: 6.7vh;
+    width: 9vw;
+    margin: 0 0 0 0.5vw;
+    padding: 1.5vh 0 0 1.7vw;
+}

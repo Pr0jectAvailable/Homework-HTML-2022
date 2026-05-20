@@ -1,0 +1,42 @@
+body{
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 20% 31% 1% 8% 1% 19% 20%;
+    grid-template-rows: 10% .5% 50% 1% 30% .5% 8%;
+    grid-template-areas: "header header header header header header header"
+                         ". . . . . . ."
+                         ". maincontent maincontent maincontent . sidebar ."
+                         ". . . . . . ."
+                         ". section1 . sectoion2 sectoion2 sectoion2 ."
+                         ". . . . . . ."
+                         "footer footer footer footer footer footer footer";
+}
+*{box-sizing: border-box;}
+.maincontent{
+    background-color: antiquewhite;
+    grid-area: maincontent;
+}
+.sidebar{
+    background-color:aqua;
+    grid-area: sidebar;
+}
+.header{
+    background-color:aquamarine;
+    grid-area: header;
+}
+.section1{
+    background-color:violet;
+    grid-area: section1;
+
+}
+.section2{
+    background-color:cadetblue;
+    grid-area: sectoion2;
+}
+.footer{
+    background-color:darkblue;
+    grid-area: footer;
+}

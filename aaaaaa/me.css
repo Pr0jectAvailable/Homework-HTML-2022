@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+.square{
+    width: 200px;
+    height: 202px;
+    background-color: blue;
+}
+.square2{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: absolute;
+    top:20vw;
+    left: 20vw;
+    pointer-events: none;
+    transition-duration: 5s;
+}
+.square:hover .square2{
+    left: 1500px;
+    background-color: aquamarine;
+    /* transition-duration: 2s;
+    transition-property: all;
+    transition-delay: 0s;
+    transition-timing-function: ease-in-out; */
+    transition: all 2s ease 0s;
+}

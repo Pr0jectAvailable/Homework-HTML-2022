@@ -1,0 +1,16 @@
+ul{
+    list-style-type: none;
+}
+ul li{
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+input[name="username"]{
+    outline: none;
+    border: none;
+    color:antiquewhite;
+}
+input[name="username"]::placeholder{
+
+    color:burlywood;
+}
